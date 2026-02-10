@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clientes</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #ffffff;
+            color: #1b5e20;
+            text-align: center;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            background-color: #e8f5e9;
+            margin: 10px auto;
+            padding: 10px;
+            width: 300px;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            margin-top: 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #fbc02d;
+            color: #1b5e20;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Clientes</h1>
+</header>
+
+<ul>
+    {% for cliente in clientes %}
+        <li>{{ cliente }}</li>
+    {% endfor %}
+</ul>
+
+<a href="/bancos/">
+    <button>Volver a Bancos</button>
+</a>
+
+</body>
+</html>
